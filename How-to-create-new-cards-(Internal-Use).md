@@ -1,11 +1,11 @@
-Your card should abide by the following
+# Your card should abide by the following
 * Use the new card template html document located in the main repo folder
 * Do not use any external styles or scripts
 * Use internal stylesheet
 * Use internal script tags
 * Choose one fixed card size
 
-Your card can incorporate dynamic data population through the following classes
+# Your card can incorporate dynamic data population through the following classes
 * .gc-login = GitHub Username and links to GitHub profile
 * .gc-name = GitHub Name and links to GitHub profile
 * .gc-avatar-url = GitHub Avatar URL
