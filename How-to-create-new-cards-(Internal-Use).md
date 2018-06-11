@@ -6,14 +6,15 @@
 * Choose one fixed card size
 
 # Your card can incorporate dynamic data population through the following classes
-* .gc-login = GitHub Username and links to GitHub profile
-* .gc-name = GitHub Name and links to GitHub profile
-* .gc-avatar-url = GitHub Avatar URL
-* .gc-avatar-link = Github profile link
-* .gc-num-repos = Number of public GitHub repos
-* .gc-repos-link = Link to GitHub Repos page
-* .gc-num-gists = Number of public GitHub gists
-* .gc-gists-link = Link to GitHub Gists
-* .gc-num-followers = Number of GitHub followers
-* .gc-followers-link = Link git GitHub followers page
-* .gc-bio-text = GitHub Bio Text
+* .gc-login = .innerhtml = GitHub Username and href = GitHub profile
+* .gc-name = .innerhtml = GitHub Name and href = GitHub profile
+* .gc-avatar-url = img src = GitHub Avatar URL
+* .gc-avatar-link = href= Github profile
+* .gc-num-repos = .innerhtml = Number of public GitHub repos
+* .gc-repos-link = href = Link to GitHub Repos page
+* .gc-num-gists = .innerhtml = Number of public GitHub gists
+* .gc-gists-link = href = Link to GitHub Gists
+* .gc-num-followers = innerhtml = Number of GitHub followers
+* .gc-followers-link = href = Link git GitHub followers page
+* .gc-bio-text = .innerhtml = GitHub Bio Text
+* .gc-primary = style.backgroundColor = pri query string arg
