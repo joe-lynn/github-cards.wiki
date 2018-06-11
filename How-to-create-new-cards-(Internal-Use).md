@@ -17,5 +17,3 @@ Your card can incorporate dynamic data population through the following classes
 * .gc-num-followers = Number of GitHub followers
 * .gc-followers-link = Link git GitHub followers page
 * .gc-bio-text = GitHub Bio Text
-
-* .gc-avatar-link = 
