@@ -18,3 +18,9 @@
 * .gc-followers-link = href = Link git GitHub followers page
 * .gc-bio-text = .innerhtml = GitHub Bio Text
 * .gc-primary = style.backgroundColor = pri query string arg
+
+| Classname | Required Element(s) | Attribute(s) replaced | Replacement value(s) |
+|-----------|---------------------|-----------------------|----------------------|
+|           |                     |                       |                      |
+|           |                     |                       |                      |
+|           |                     |                       |                      |
