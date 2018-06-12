@@ -5,6 +5,7 @@
 * Use internal script tags
 * Choose one fixed card size
 
+
 # Your card can incorporate dynamic data population through the following classes
 * .gc-login = .innerhtml = GitHub Username and href = GitHub profile
 * .gc-name = .innerhtml = GitHub Name and href = GitHub profile
@@ -23,4 +24,12 @@
 |-----------|---------------------|-----------------------|----------------------|
 |           |                     |                       |                      |
 |           |                     |                       |                      |
+
+| Value                                                                                                                             | Class Name     | Attribute Affected | Example Usage | 
+|-----------------------------------------------------------------------------------------------------------------------------------|----------------|--------------------|---------------| 
+| GitHub Name and Link,gc-name,href and inner html,"<a href="""" class=""gc-name""></a>"                                            |                |                    |               | 
+| GitHub User Name and Link,gc-login,href and inner html,"<a href="""" class=""gc-login""></a>"                                     |                |                    |               | 
+| GitHub Avatar Image URL,gc-avatar-url,img src,"<a class=""gc-avatar-link"" href=""""><img class=""gc-avatar-url""  src=""""></a>" |                |                    |               | 
+| GitHub Profile Link                                                                                                               | gc-avatar-link | href               |               | 
+
 |           |                     |                       |                      |
