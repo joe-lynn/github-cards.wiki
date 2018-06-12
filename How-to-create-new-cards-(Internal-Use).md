@@ -25,11 +25,14 @@
 |           |                     |                       |                      |
 |           |                     |                       |                      |
 
-| Value                                                                                                                             | Class Name     | Attribute Affected | Example Usage | 
-|-----------------------------------------------------------------------------------------------------------------------------------|----------------|--------------------|---------------| 
-| GitHub Name and Link,gc-name,href and inner html,"<a href="""" class=""gc-name""></a>"                                            |                |                    |               | 
-| GitHub User Name and Link,gc-login,href and inner html,"<a href="""" class=""gc-login""></a>"                                     |                |                    |               | 
-| GitHub Avatar Image URL,gc-avatar-url,img src,"<a class=""gc-avatar-link"" href=""""><img class=""gc-avatar-url""  src=""""></a>" |                |                    |               | 
-| GitHub Profile Link                                                                                                               | gc-avatar-link | href               |               | 
-
-|           |                     |                       |                      |
+| Value                     | Class Name     | Attribute Affected  | Example Usage                                                     | 
+|---------------------------|----------------|---------------------|-------------------------------------------------------------------| 
+| GitHub Name and Link      | gc-name        | href and inner html | <a href="" class="gc-name"></a> | 
+| GitHub User Name and Link | gc-login       | href and inner html | <a href="" class="gc-login"></a> | 
+| GitHub Avatar Image URL   | gc-avatar-url  | img src             | <a class="gc-avatar-link" href=""><img class="gc-avatar-url" src=""></a> | 
+| GitHub Profile Link       | gc-avatar-link | href                | <a class="gc-avatar-link" href=""></a> |
+| GitHub Repos Count and Link | gc-num-repos and gc-repos-link | href and inner html | <a class="gc-repos-link" href=""><h1>REPOS</h1><div class="gc-num-repos"></div></a> |
+| GitHub Gists Count and Link | gc-num-gists and gc-gists-link | href and inner html | <a class="gc-gists-link" href=""><h1>GISTS</h1><div class="gc-num-gists"></div></a> |
+| GitHub Followers Count and Link | gc-num-followers and gc-followers-link | href and inner html | <a class="gc-followers-link" href=""><h1>FOLLOWERS</h1><div class="gc-num-followers"></div></a> |
+| GitHub Bio Text | gc-bio-text | inner html | <div class="gc-bio-text"></div> |
+| Primary Card Color | gc-primary | background-color | <div class="container gc-primary"><!-- Card Content --></div> |
